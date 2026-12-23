@@ -1,7 +1,8 @@
-# SyncBridge 1.0.1
+# SyncBridge
 
-Keeps pairs of folders in sync on Windows. Either side can be a folder on this PC, a mapped drive
-(`Z:\Backup`), a USB drive, or a shared folder on another computer or NAS (`\\NAS\Photos`).
+Free folder sync and backup software for Windows. SyncBridge backs up, mirrors or two-way syncs pairs of folders, by hand or
+on a schedule. Either side can be a folder on this PC, a mapped drive (`Z:\Backup`), a USB drive, or a shared folder on
+another computer or NAS (`\\NAS\Photos`).
 
 ![The Jobs screen, with three sample jobs](screenshots/jobs-light.png)
 
