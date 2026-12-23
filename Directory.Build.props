@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <!-- Keeps the folder this was built in (and the Windows user name in it) out of the finished program. -->
+    <PathMap>$(MSBuildThisFileDirectory)=/_/</PathMap>
+  </PropertyGroup>
+</Project>

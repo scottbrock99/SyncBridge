@@ -1,0 +1,16 @@
+bin/
+obj/
+publish/
+installer/output/
+ui/node_modules/
+*.user
+.vs/
+node_modules/
+TestResults/
+.claude/
+*.log
+*.pfx
+*.snk
+.env
+Thumbs.db
+desktop.ini

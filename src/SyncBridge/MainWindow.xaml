@@ -1,0 +1,11 @@
+<Window x:Class="SyncBridge.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:wv2="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
+        Title="SyncBridge" Width="1200" Height="800" MinWidth="960" MinHeight="620"
+        WindowStartupLocation="CenterScreen" Background="#F5F7F8"
+        Icon="assets/AppIcon.ico">
+    <Grid>
+        <wv2:WebView2 x:Name="Web" />
+    </Grid>
+</Window>
